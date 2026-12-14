@@ -1,0 +1,16 @@
+# 4uweb
+
+> 4uweb je česká webová agentura. Tvoříme webové stránky, e-shopy, systémy na míru, aplikace a integrace čistým kódem. Nepoužíváme WordPress ani krabicová řešení – vše stavíme na vlastních rychlých a bezpečných systémech, vlastním hostingu a databázích. Působíme v České republice a na Slovensku.
+
+## Stránky
+- [Domů](https://www.4uweb.cz/): přehled služeb, projektů a průběhu spolupráce
+- [O nás](https://www.4uweb.cz/o-nas/): jak pracujeme a proč kódujeme vše sami
+- [Služby](https://www.4uweb.cz/sluzby/): UI/UX design, weby a systémy, e-shopy, aplikace, SaaS, hosting
+- [Projekty](https://www.4uweb.cz/projekty/): reference a realizované weby
+- [Ceník](https://www.4uweb.cz/cenik/): nezávazná kalkulace projektu
+- [Kontakt](https://www.4uweb.cz/kontakt/): poptávkový formulář, e-mail, telefon, WhatsApp
+
+## Kontakt
+- E-mail: 4uweb@seznam.cz
+- Smlouvy a fakturace: 4uweb-sluzby@seznam.cz
+- Telefon / WhatsApp: +420 605 897 255
