@@ -1,0 +1,13 @@
+NASAZENI NOVEHO WEBU 4uweb
+1. Zalohujte soucasny web.
+2. Odkazy na IG a FB jsou vyplnene v assets/config.js, zkontrolujte je.
+   Analytika: do stejneho souboru vlozte do window.SITE.ga ID mereni z Google Analytics 4.
+3. Doplnte udaje [DOPLNIT ...] v ochrana-osobnich-udaju, obchodni-podminky (+ en/privacy, en/terms, de/datenschutz, de/agb).
+   Podminky a GDPR nechte zkontrolovat pravnikem.
+FORMULAR: send.php potrebuje hosting s PHP (7.4+) a funkci mail(). Po nasazeni odeslete zkusebni
+   poptavku i fakturacni dotaz a zkontrolujte i SPAM. Nastavte schranku noreply@4uweb.cz a SPF zaznam domeny.
+4. Nahrajte obsah slozky do korene webu vcetne .htaccess. NEMAZTE slozku /img: nahledy projektu se po prejeti mysi nacitaji z https://www.4uweb.cz/img/projects/. Pokud domenu presunete na Vercel nebo novy hosting, zkopirujte tam slozku /img/projects ze stareho webu.
+   Soucasny .htaccess si nejdriv projdete, at o nic neprijdete.
+5. Otestujte stranky, menu, formular a cookie listu.
+6. Google Search Console: odeslete https://www.4uweb.cz/sitemap.xml
+7. Analytiku/reklamni kody spoustejte az po souhlasu: addEventListener('consent', e => { if (e.detail.analytics) {...} })
